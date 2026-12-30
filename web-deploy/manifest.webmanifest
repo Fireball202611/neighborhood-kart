@@ -1,0 +1,19 @@
+{
+  "name": "Neighborhood Kart",
+  "short_name": "NKart",
+  "description": "Real-street map-diorama kart racer using local OpenStreetMap data, real hills, and live weather. Address stays strictly on your device.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#f2efe9",
+  "theme_color": "#ff5a36",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

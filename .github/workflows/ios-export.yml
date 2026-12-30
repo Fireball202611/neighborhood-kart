@@ -1,0 +1,18 @@
+name: Godot 4.8 iOS Build (No-Mac CI Stub)
+
+# Prepared by Launch. Uncomment & add Apple secrets when ready for TestFlight / App Store ($99/yr Apple Developer).
+on:
+  workflow_dispatch:
+
+jobs:
+  build-ios:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Placeholder — Install Godot 4.8 + Export Templates
+        run: |
+          echo "Download Godot 4.8 + export templates matching project.godot"
+          echo "Required GitHub Secrets when enabling:"
+          echo "  APPLE_CERT_P12_BASE64, APPLE_CERT_PASSWORD, APPLE_PROVISIONING_PROFILE_BASE64"
+          echo "  ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8_BASE64"
+          echo "See docs/launch-ios-no-mac.md in your studio repo for full OpenSSL CSR + Fastlane steps."

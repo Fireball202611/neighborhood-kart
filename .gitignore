@@ -1,0 +1,20 @@
+# Godot generated files
+godot/.godot/
+godot/export_templates/
+godot/build/
+
+# Privacy & signing secrets (NEVER commit!)
+*.p12
+*.p8
+*.cer
+*.csr
+*.key
+*.mobileprovision
+*local_address*
+*map_cache*
+.env
+.env.*
+
+# OS noise
+.DS_Store
+Thumbs.db
